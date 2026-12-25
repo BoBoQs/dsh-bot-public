@@ -1,0 +1,25 @@
+{
+  "note": "多 agent 统一基线身份。以内容哈希和证书指纹为准，不以文件名为准；用 tools/check_baseline.py 核对。",
+  "hostApk": {
+    "path": "dist/DSH_UI_v17.4.366.apk",
+    "bytes": 660200,
+    "sha256": "ccb11f567d3d29d1b52cf386b9c6cc47cb646d82f4cb277f4de73b196ff33f57",
+    "versionCode": 1704366,
+    "builtInUiVersion": "17.4.366",
+    "certificateSha256": "a68b10e3f745df85b290110f9e9e802ecfe312ff2d521220881bbe85fb6e12ae"
+  },
+  "deprecatedApks": [
+    {
+      "bytes": 443112,
+      "sha256": "b1b2814f131d1b6129103200653b284d7017779e5de9904b72c98791dab4b693",
+      "builtInUiVersion": "17.4.133",
+      "certificateSha256": "f3cec0414cc5d57be3b69e88179c5a548a09fd802adf985da3e54250da01ab24",
+      "reason": "对应私钥已丢失，无法签发它能接受的界面包；不得使用或作为基线"
+    }
+  ],
+  "deviceVerified": {
+    "ui": "17.4.366",
+    "reportedBy": "user",
+    "note": "真机已完成 v17.4.358 宿主覆盖安装与 v17.4.365/366 界面包实测；本包内置同步编译的 v17.4.366 APK"
+  }
+}
