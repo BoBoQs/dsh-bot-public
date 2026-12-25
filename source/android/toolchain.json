@@ -1,0 +1,15 @@
+{
+  "source": "https://dl.google.com/android/repository/repository2-1.xml",
+  "platform": {
+    "url": "https://dl.google.com/android/repository/platform-36_r02.zip",
+    "bytes": 65878410,
+    "sha1": "2c1a80dd4d9f7d0e6dd336ec603d9b5c55a6f576"
+  },
+  "buildTools": {
+    "url": "https://dl.google.com/android/repository/build-tools_r36_linux.zip",
+    "bytes": 63737259,
+    "sha1": "b0b6376977657e8ad9b969bacf4093601da2c6fb"
+  },
+  "jdk": "17; jdk.compiler module",
+  "sdkToolsBundledInProject": false
+}

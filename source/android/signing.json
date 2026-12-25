@@ -1,0 +1,8 @@
+{
+  "keyAlias": "dsh-ui",
+  "certificateSha256": "a68b10e3f745df85b290110f9e9e802ecfe312ff2d521220881bbe85fb6e12ae",
+  "keyAlgorithm": "RSA",
+  "keyBits": 3072,
+  "privateMaterialIncluded": false,
+  "keyKind": "public-no-key"
+}
