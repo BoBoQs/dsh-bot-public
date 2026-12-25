@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="refresh" android:enabled="true" android:icon="@drawable/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_refresh">
+        <intent android:action="io.dsh.customui.REFRESH" android:targetPackage="io.dsh.customui"
+            android:targetClass="io.dsh.customui.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="keyboard" android:enabled="true" android:icon="@drawable/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_keyboard">
+        <intent android:action="io.dsh.customui.KEYBOARD" android:targetPackage="io.dsh.customui"
+            android:targetClass="io.dsh.customui.MainActivity" />
+    </shortcut>
+</shortcuts>
